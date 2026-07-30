@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shinoa Hiiragi — Fan Site</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Audiowide&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="topbar">
+      <div class="brand">
+        <h1>Shinoa Hiiragi</h1>
+        <small class="tag">Seraph of the End — Fan site</small>
+      </div>
+      <nav class="nav">
+        <button data-section="hero">Home</button>
+        <button data-section="bio">Biography</button>
+        <button data-section="profile">Profile</button>
+        <button data-section="quotes">Quotes</button>
+        <button data-section="gallery">Gallery</button>
+        <select id="lang-select" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="ru">RU</option>
+        </select>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="section">
+        <div class="hero-inner">
+          <div class="hero-portrait">
+            <img src="assets/image-placeholder.svg" alt="Shinoa portrait placeholder">
+          </div>
+          <div class="hero-text">
+            <h2 data-lang="en">Shinoa Hiiragi</h2>
+            <h2 data-lang="ru">Шиноа Хиираги</h2>
+            <p data-lang="en">A witty and sharp Exorcist sergeant from the Hiiragi family — calm, sarcastic, and skilled in combat.</p>
+            <p data-lang="ru">Остроумная и решительная сержант-экзорцист из семьи Хиираги — хладнокровная, саркастичная и искусная в бою.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="bio" class="section" hidden>
+        <h3 data-lang="en">Biography — Story</h3>
+        <h3 data-lang="ru">Биография — История</h3>
+        <article>
+          <p data-lang="en">Shinoa Hiiragi grew up as part of the influential Hiiragi family. Trained as an Exorcist, she became known for her tactical mind and characteristic dry humor. This section summarizes key moments and a timeline for readers who want to dive deeper into her story.</p>
+          <p data-lang="ru">Шиноа Хиираги выросла в семье Хиираги — влиятельной и загадочной. Обученная как экзорцист, она прославилась тактическим умом и фирменным сухим юмором. Здесь кратко изложены ключевые моменты её пути.</p>
+
+          <ul class="timeline">
+            <li><strong>Childhood</strong> — <span data-lang="en">Raised within Hiiragi household, early training</span><span data-lang="ru">Выросла в доме Хиираги, раннее обучение</span></li>
+            <li><strong>Joining the Exorcists</strong> — <span data-lang="en">Became an Exorcist and a leader</span><span data-lang="ru">Стала экзорцистом и лидером</span></li>
+            <li><strong>Major events</strong> — <span data-lang="en">Key battles, personal growth and revelations</span><span data-lang="ru">Ключевые сражения, личностный рост и откровения</span></li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="profile" class="section" hidden>
+        <h3 data-lang="en">Character Profile</h3>
+        <h3 data-lang="ru">Характеристика</h3>
+        <div class="grid">
+          <div class="card">
+            <h4 data-lang="en">Personality</h4>
+            <h4 data-lang="ru">Личность</h4>
+            <p data-lang="en">Witty, composed, sometimes sarcastic. Loyal to friends, strategic in combat.</p>
+            <p data-lang="ru">Острый ум, хладнокровие и сарказм. Верна друзьям, стратег в бою.</p>
+          </div>
+          <div class="card">
+            <h4 data-lang="en">Abilities</h4>
+            <h4 data-lang="ru">Способности</h4>
+            <p data-lang="en">Skilled marksman and swordfighter; commands a weapon with unique traits. Tactical combatant.</p>
+            <p data-lang="ru">Опытная в стрельбе и фехтовании; владеет оружием с уникальными свойствами. Тактический боец.</p>
+          </div>
+          <div class="card">
+            <h4 data-lang="en">Role</h4>
+            <h4 data-lang="ru">Роль</h4>
+            <p data-lang="en">Sergeant, team leader, and a complex ally with strong sense of duty.</p>
+            <p data-lang="ru">Сержант, лидер отряда и сложный союзник с сильным чувством долга.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="quotes" class="section" hidden>
+        <h3 data-lang="en">Quotes & Excerpts</h3>
+        <h3 data-lang="ru">Цитаты и фрагменты</h3>
+        <p class="note" data-lang="en">Contains short, original summaries and brief public-domain style lines. No copyrighted manga text is included.</p>
+        <p class="note" data-lang="ru">Содержит короткие оригинальные пересказы и краткие строки в свободном стиле. Тексты манги не включены.</p>
+        <ul class="quotes-list">
+          <li>"Calm when needed, ruthless when required."</li>
+          <li>"A leader's strength is measured by how they protect others."</li>
+          <li>"Wit can be as sharp as any blade."</li>
+        </ul>
+      </section>
+
+      <section id="gallery" class="section" hidden>
+        <h3 data-lang="en">Gallery</h3>
+        <h3 data-lang="ru">Галерея</h3>
+        <div class="gallery-grid">
+          <figure class="thumb"><img src="assets/image-placeholder.svg" alt="placeholder" data-full="assets/image-placeholder.svg"><figcaption>Portrait</figcaption></figure>
+          <figure class="thumb"><img src="assets/image-placeholder.svg" alt="placeholder" data-full="assets/image-placeholder.svg"><figcaption>Scene</figcaption></figure>
+          <figure class="thumb"><img src="assets/gif-placeholder.svg" alt="gif placeholder" data-full="assets/gif-placeholder.svg"><figcaption>Animated</figcaption></figure>
+        </div>
+        <div id="lightbox" class="lightbox" hidden>
+          <button id="lb-close">×</button>
+          <img id="lb-img" src="" alt="expanded">
+        </div>
+      </section>
+
+      <section id="sources" class="section" hidden>
+        <h3 data-lang="en">Sources & Credits</h3>
+        <h3 data-lang="ru">Источники и кредит</h3>
+        <p data-lang="en">This fan site contains original text and public-domain-style summaries. Replace placeholders with your own legally obtained images. See README for details.</p>
+        <p data-lang="ru">Этот фан-сайт содержит оригинальные тексты и пересказы в свободном стиле. Замените заглушки на легально полученные изображения. Подробности в README.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Shinoa Hiiragi — Fan Site • Made with care</p>
+    </footer>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

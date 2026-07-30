@@ -1,0 +1,31 @@
+name: Deploy site to gh-pages
+
+on:
+  push:
+    branches:
+      - feature/shinoa-site
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prepare static site
+        run: |
+          rm -rf dist || true
+          mkdir -p dist
+          # copy site files (excluding workflow files)
+          rsync -av --exclude='.git' --exclude='.github' --exclude='dist' ./ dist/ >/dev/null || true
+
+      - name: Deploy to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: gh-pages
