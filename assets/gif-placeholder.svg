@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="100%" height="100%" fill="#060010"/>
+  <circle cx="160" cy="180" r="40" fill="#7f39ff">
+    <animate attributeName="r" values="30;44;30" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="320" cy="180" r="34" fill="#9b59ff">
+    <animate attributeName="r" values="26;40;26" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="480" cy="180" r="38" fill="#b88fff">
+    <animate attributeName="r" values="28;44;28" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="50%" y="85%" fill="#d9cffb" font-family="Poppins" font-size="14" text-anchor="middle">GIF Placeholder — replace /assets/gif-placeholder.svg</text>
+</svg>
